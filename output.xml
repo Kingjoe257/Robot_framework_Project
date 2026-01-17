@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4 (Python 3.13.2 on win32)" generated="2026-01-13T10:17:39.832202" rpa="false" schemaversion="5">
+<suite id="s1" name="Create NewUser" source="C:\Users\HP\PycharmProjects\Robot_framework_Project\Create_NewUser.robot">
+<kw name="Get to a login page" owner="Keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-01-13T10:17:41.445996" level="INFO">Opening browser 'chrome' to base url 'http://www.automationpractice.pl/index.php'.</msg>
+<msg time="2026-01-13T10:17:54.306063" level="WARN">The chromedriver version (142.0.7444.175) detected in PATH at C:\Users\HP\DRIVER\chromedriver.exe might not be compatible with the detected chrome version (143.0.7499.170); currently, chromedriver 143.0.7499.192 is recommended for chrome 143.*, so it is advised to delete the driver in PATH and retry</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-01-13T10:17:41.445715" elapsed="37.780776"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-01-13T10:18:19.226931" elapsed="0.067430"/>
+</kw>
+<kw name="Wait and Click Element" owner="Keywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${Selector}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-13T10:18:19.298135" elapsed="0.155793"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-13T10:18:19.454366" level="INFO">Clicking element 'class:login'.</msg>
+<arg>${Selector}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-13T10:18:19.454118" elapsed="1.741907"/>
+</kw>
+<arg>${SIGNIN_BTN}</arg>
+<doc>wait until element is enabled before clicking</doc>
+<status status="PASS" start="2026-01-13T10:18:19.294868" elapsed="1.901381"/>
+</kw>
+<status status="PASS" start="2026-01-13T10:17:41.444181" elapsed="39.752226"/>
+</kw>
+<test id="s1-t1" name="Add new address" line="18">
+<kw name="LOGIN" owner="Keywords">
+<kw name="Wait and Input Text" owner="Keywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${Selector}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-13T10:18:21.198702" elapsed="0.034111"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-13T10:18:21.233652" level="INFO">Typing text '' into text field 'name:email'.</msg>
+<arg>${Selector}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-13T10:18:21.233206" elapsed="0.111068"/>
+</kw>
+<arg>${EMAIL}</arg>
+<arg>${USERNAME}</arg>
+<doc>wait until element is enabled before inputting text</doc>
+<status status="PASS" start="2026-01-13T10:18:21.198295" elapsed="0.146122"/>
+</kw>
+<kw name="Wait and Input Text" owner="Keywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${Selector}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-13T10:18:21.345106" elapsed="0.031667"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-13T10:18:21.377470" level="INFO">Typing text '' into text field 'id:passwd'.</msg>
+<arg>${Selector}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-13T10:18:21.377039" elapsed="0.090788"/>
+</kw>
+<arg>${PASSWD}</arg>
+<arg>${PASSWORD}</arg>
+<doc>wait until element is enabled before inputting text</doc>
+<status status="PASS" start="2026-01-13T10:18:21.344658" elapsed="0.123366"/>
+</kw>
+<kw name="Wait and Click Element" owner="Keywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${Selector}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-13T10:18:21.469083" elapsed="0.032219"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-13T10:18:21.501718" level="INFO">Clicking element 'id:SubmitLogin'.</msg>
+<arg>${Selector}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-13T10:18:21.501485" elapsed="0.728936"/>
+</kw>
+<arg>${LOGIN_BTN}</arg>
+<doc>wait until element is enabled before clicking</doc>
+<status status="PASS" start="2026-01-13T10:18:21.468381" elapsed="0.762224"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-01-13T10:18:22.407928" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-01-13T10:18:22.408106" level="FAIL">Page should have contained text 'Agbai Joseph' but did not.</msg>
+<arg>${ASSERT}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="FAIL" start="2026-01-13T10:18:22.230785" elapsed="0.243365">Page should have contained text 'Agbai Joseph' but did not.</status>
+</kw>
+<arg>${USERNAME}</arg>
+<arg>${PASSWORD}</arg>
+<status status="FAIL" start="2026-01-13T10:18:21.197642" elapsed="1.276715">Page should have contained text 'Agbai Joseph' but did not.</status>
+</kw>
+<kw name="Add a new address" owner="Keywords">
+<status status="NOT RUN" start="2026-01-13T10:18:22.474901" elapsed="0.000061"/>
+</kw>
+<tag>RUN</tag>
+<status status="FAIL" start="2026-01-13T10:18:21.196557" elapsed="1.278822">Page should have contained text 'Agbai Joseph' but did not.</status>
+</test>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-01-13T10:18:22.476817" elapsed="2.297595"/>
+</kw>
+<doc>Verifying new user functionality</doc>
+<status status="FAIL" start="2026-01-13T10:17:39.834621" elapsed="44.940306"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">RUN</stat>
+</tag>
+<suite>
+<stat name="Create NewUser" id="s1" pass="0" fail="1" skip="0">Create NewUser</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-01-13T10:17:54.306063" level="WARN">The chromedriver version (142.0.7444.175) detected in PATH at C:\Users\HP\DRIVER\chromedriver.exe might not be compatible with the detected chrome version (143.0.7499.170); currently, chromedriver 143.0.7499.192 is recommended for chrome 143.*, so it is advised to delete the driver in PATH and retry</msg>
+</errors>
+</robot>

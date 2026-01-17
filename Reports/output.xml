@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4 (Python 3.13.2 on win32)" generated="2026-01-13T15:47:05.358536" rpa="false" schemaversion="5">
+<suite id="s1" name="Create NewUser" source="C:\Users\HP\PycharmProjects\Robot_framework_Project\Create_NewUser.robot">
+<kw name="Get to a login page" owner="Keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-01-13T15:47:06.312793" level="INFO">Opening browser 'chrome' to base url 'http://www.automationpractice.pl/index.php'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-01-13T15:47:06.312480" elapsed="13.881289"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-01-13T15:47:20.194155" elapsed="0.098235"/>
+</kw>
+<kw name="Wait and Click Element" owner="Keywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${Selector}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-13T15:47:20.293927" elapsed="0.071371"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-13T15:47:20.366401" level="INFO">Clicking element 'class:login'.</msg>
+<arg>${Selector}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-13T15:47:20.365815" elapsed="1.361553"/>
+</kw>
+<arg>${SIGNIN_BTN}</arg>
+<doc>wait until element is enabled before clicking</doc>
+<status status="PASS" start="2026-01-13T15:47:20.292948" elapsed="1.434584"/>
+</kw>
+<status status="PASS" start="2026-01-13T15:47:06.310955" elapsed="15.416702"/>
+</kw>
+<test id="s1-t1" name="Add new address" line="18">
+<kw name="LOGIN" owner="Keywords">
+<kw name="Wait and Input Text" owner="Keywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${Selector}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-13T15:47:21.729500" elapsed="0.044129"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-13T15:47:21.774595" level="INFO">Typing text 'josephkingjoe257@gmail.com' into text field 'name:email'.</msg>
+<arg>${Selector}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-13T15:47:21.773994" elapsed="0.275519"/>
+</kw>
+<arg>${EMAIL}</arg>
+<arg>${USERNAME}</arg>
+<doc>wait until element is enabled before inputting text</doc>
+<status status="PASS" start="2026-01-13T15:47:21.729043" elapsed="0.320703"/>
+</kw>
+<kw name="Wait and Input Text" owner="Keywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${Selector}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-13T15:47:22.050900" elapsed="0.040160"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-13T15:47:22.091961" level="INFO">Typing text 'Kingjoe257' into text field 'id:passwd'.</msg>
+<arg>${Selector}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-13T15:47:22.091386" elapsed="0.124493"/>
+</kw>
+<arg>${PASSWD}</arg>
+<arg>${PASSWORD}</arg>
+<doc>wait until element is enabled before inputting text</doc>
+<status status="PASS" start="2026-01-13T15:47:22.050148" elapsed="0.165985"/>
+</kw>
+<kw name="Wait and Click Element" owner="Keywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${Selector}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-13T15:47:22.217705" elapsed="0.028187"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-13T15:47:22.246580" level="INFO">Clicking element 'id:SubmitLogin'.</msg>
+<arg>${Selector}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-13T15:47:22.246191" elapsed="1.609191"/>
+</kw>
+<arg>${LOGIN_BTN}</arg>
+<doc>wait until element is enabled before clicking</doc>
+<status status="PASS" start="2026-01-13T15:47:22.216870" elapsed="1.638788"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-01-13T15:47:23.882503" level="INFO">Current page contains text 'Agbai Joseph'.</msg>
+<arg>${ASSERT}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-01-13T15:47:23.856028" elapsed="0.026602"/>
+</kw>
+<arg>${USERNAME}</arg>
+<arg>${PASSWORD}</arg>
+<status status="PASS" start="2026-01-13T15:47:21.728563" elapsed="2.154207"/>
+</kw>
+<kw name="Add a new address" owner="Keywords">
+<kw name="Wait and Click Element" owner="Keywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${Selector}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-13T15:47:23.885008" elapsed="0.038237"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-13T15:47:23.923758" level="INFO">Clicking element 'xpath://*[@id="center_column"]/div/div/ul/li[3]/a/span'.</msg>
+<arg>${Selector}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-13T15:47:23.923473" elapsed="0.968825"/>
+</kw>
+<arg>${MY_ADDRESS}</arg>
+<doc>wait until element is enabled before clicking</doc>
+<status status="PASS" start="2026-01-13T15:47:23.884275" elapsed="1.008198"/>
+</kw>
+<kw name="Wait and Click Element" owner="Keywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${Selector}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-13T15:47:24.893154" elapsed="0.040429"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-13T15:47:24.934726" level="INFO">Clicking element 'xpath://span[text()= 'Add a new address']'.</msg>
+<arg>${Selector}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-13T15:47:24.934076" elapsed="2.392038"/>
+</kw>
+<arg>${ADD_NEW_ADDRESS}</arg>
+<doc>wait until element is enabled before clicking</doc>
+<status status="PASS" start="2026-01-13T15:47:24.892716" elapsed="2.433612"/>
+</kw>
+<kw name="Wait and Input Text" owner="Keywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${Selector}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-13T15:47:27.327282" elapsed="0.041072"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-13T15:47:27.368927" level="INFO">Typing text 'N0 4 Obi street' into text field 'id:address1'.</msg>
+<arg>${Selector}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-13T15:47:27.368564" elapsed="0.200555"/>
+</kw>
+<arg>${ADREX}</arg>
+<arg>N0 4 Obi street</arg>
+<doc>wait until element is enabled before inputting text</doc>
+<status status="PASS" start="2026-01-13T15:47:27.326669" elapsed="0.243213"/>
+</kw>
+<kw name="Wait and Input Text" owner="Keywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${Selector}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-13T15:47:27.571869" elapsed="0.042051"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-13T15:47:27.614684" level="INFO">Typing text 'Abuja' into text field 'name:city'.</msg>
+<arg>${Selector}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-13T15:47:27.614156" elapsed="0.146415"/>
+</kw>
+<arg>${CITY}</arg>
+<arg>Abuja</arg>
+<doc>wait until element is enabled before inputting text</doc>
+<status status="PASS" start="2026-01-13T15:47:27.570889" elapsed="0.189911"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-13T15:47:32.763105" level="INFO">Slept 5 seconds.</msg>
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-13T15:47:27.761473" elapsed="5.002163"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${STATE}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-13T15:47:32.764547" elapsed="0.082801"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2026-01-13T15:47:32.848220" level="INFO">Selecting options from selection list 'id:id_state' by label Maryland.</msg>
+<arg>${STATE}</arg>
+<arg>Maryland</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="PASS" start="2026-01-13T15:47:32.847685" elapsed="0.223377"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${POSTCODE}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-13T15:47:33.071561" elapsed="0.034586"/>
+</kw>
+<kw name="Wait and Input Text" owner="Keywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${Selector}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-13T15:47:33.107153" elapsed="0.034348"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-13T15:47:33.142363" level="INFO">Typing text '40101' into text field 'name:postcode'.</msg>
+<arg>${Selector}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-13T15:47:33.141717" elapsed="0.143888"/>
+</kw>
+<arg>${POSTCODE}</arg>
+<arg>40101</arg>
+<doc>wait until element is enabled before inputting text</doc>
+<status status="PASS" start="2026-01-13T15:47:33.106527" elapsed="0.179317"/>
+</kw>
+<kw name="Wait and Input Text" owner="Keywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${Selector}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-13T15:47:33.286815" elapsed="0.037872"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-13T15:47:33.325230" level="INFO">Typing text '09077338383' into text field 'id:phone'.</msg>
+<arg>${Selector}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-13T15:47:33.324898" elapsed="0.159800"/>
+</kw>
+<arg>${PHONENUMBER}</arg>
+<arg>09077338383</arg>
+<doc>wait until element is enabled before inputting text</doc>
+<status status="PASS" start="2026-01-13T15:47:33.286227" elapsed="0.198726"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-13T15:47:38.486227" level="INFO">Slept 5 seconds.</msg>
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-13T15:47:33.485249" elapsed="5.001277"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>${ALIAS}</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-13T15:47:38.487051" elapsed="0.081660"/>
+</kw>
+<kw name="Wait and Input Text" owner="Keywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${Selector}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-13T15:47:38.570645" elapsed="0.033417"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-13T15:47:38.604709" level="INFO">Typing text 'Havard' into text field 'id:alias'.</msg>
+<arg>${Selector}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-13T15:47:38.604343" elapsed="0.167251"/>
+</kw>
+<arg>${ALIAS}</arg>
+<arg>Havard</arg>
+<doc>wait until element is enabled before inputting text</doc>
+<status status="PASS" start="2026-01-13T15:47:38.569915" elapsed="0.201875"/>
+</kw>
+<kw name="Wait and Click Element" owner="Keywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${Selector}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-13T15:47:38.772709" elapsed="0.034715"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-13T15:47:38.807964" level="INFO">Clicking element 'xpath://*[@id="submitAddress"]/span'.</msg>
+<arg>${Selector}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-13T15:47:38.807652" elapsed="5.106690"/>
+</kw>
+<arg>${SAVE_BTN}</arg>
+<doc>wait until element is enabled before clicking</doc>
+<status status="PASS" start="2026-01-13T15:47:38.772124" elapsed="5.142465"/>
+</kw>
+<status status="PASS" start="2026-01-13T15:47:23.883601" elapsed="20.031177"/>
+</kw>
+<tag>RUN</tag>
+<status status="PASS" start="2026-01-13T15:47:21.727761" elapsed="22.187661"/>
+</test>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-01-13T15:47:43.917541" elapsed="2.416760"/>
+</kw>
+<doc>Verifying new user functionality</doc>
+<status status="PASS" start="2026-01-13T15:47:05.361844" elapsed="40.972932"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">RUN</stat>
+</tag>
+<suite>
+<stat name="Create NewUser" id="s1" pass="1" fail="0" skip="0">Create NewUser</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
